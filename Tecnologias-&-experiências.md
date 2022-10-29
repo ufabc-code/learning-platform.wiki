@@ -1,17 +1,11 @@
+
+
 1. Nunca vi e nem utilizei
 2. Ja vi algumas utilizações
 3. Ja utilizei algumas vezes
 4. Utilizo sempre
 5. Especialista
 
-Pretensão de desenvolvimento OFF-Lab (4h)
-| Nomes   |   Dia   |
-| --------|:-------:|
-| Aline   | Domingo |
-| Heber   |    ?    |
-| Renan   |    ?    |
-| Robert  |    ?    |
-| Wesley  |    ?    |
 
 
 Sprint 1:
