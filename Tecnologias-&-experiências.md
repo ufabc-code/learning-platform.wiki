@@ -1,4 +1,4 @@
-#### REGRA DE CONHECIMENTO
+## REGRA DE CONHECIMENTO
 
 1. Nunca vi e nem utilizei
 2. Ja vi algumas utilizações
