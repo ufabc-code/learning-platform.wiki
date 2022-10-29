@@ -1,4 +1,4 @@
-Pretensão de desenvolvimento OFF-Lab (4h)
+Pretensão de desenvolvimento (4h)
 
 | Nomes   |   Dia   |
 | --------|:-------:|
