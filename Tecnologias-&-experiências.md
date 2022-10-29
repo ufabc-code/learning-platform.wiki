@@ -4,10 +4,20 @@
 4. Utilizo sempre
 5. Especialista
 
+Pretensão de desenvolvimento OFF-Lab (4h)
+| Nomes   |   Dia   |
+| --------|:-------:|
+| Aline   | Domingo |
+| Heber   |    ?    |
+| Renan   |    ?    |
+| Robert  |    ?    |
+| Wesley  |    ?    |
+
+
 Sprint 1:
 | Nomes   | HTML | CSS | Javascript | Typescript | NodeJS | NextJS | React | Tailwind | MongoDB | TRPC | Git | Github | Jest | RTL |
 | --------| :--: | :-: | :--------: | :--------: | :----: | :----: | :---: | :------: | :-----: | :--: | :-: | :----: | :--: | :-: |
-| Aline   |  3   |  3  |     3      |      3     |    2   |    1   |   2   |     1    |    1    |   1  |  4  |   3    |   1  |  1  |
+| Aline   |  3   |  3  |     3      |      2     |    2   |    1   |   2   |     1    |    1    |   1  |  4  |   3    |   1  |  1  |
 | Heber   |  3   |  3  |     4      |      4     |    3   |    1   |   1   |     1    |    2    |   1  |  4  |   3    |   1  |  1  |
 | Renan   |  4   |  5  |     4      |      4     |    3   |    4   |   5   |     4    |    1    |   2  |  5  |   4    |   4  |  5  |
 | Robert  |  4   |  3  |     4      |      4     |    4   |    2   |   4   |     3    |    3    |   1  |  3  |   3    |   4  |  1  |
@@ -16,7 +26,7 @@ Sprint 1:
 Sprint 2:
 | Nomes   | HTML | CSS | Javascript | Typescript | NodeJS | NextJS | React | Tailwind | MongoDB | TRPC | Git | Github | Jest | RTL |
 | --------| :--: | :-: | :--------: | :--------: | :----: | :----: | :---: | :------: | :-----: | :--: | :-: | :----: | :--: | :-: |
-| Aline   |  ?   |  ?  |     ?      |      ?     |    ?   |    ?   |   ?   |     ?    |    ?    |   ?  |  ?  |   ?    |   ?  |  ?  |
+| Aline   |  3   |  3  |     3      |      2     |    2   |    1   |   2   |     2    |    1    |   1  |  4  |   3    |   1  |  1  |
 | Heber   |  3   |  3  |     4      |      4     |    3   |    1   |   2   |     2    |    2    |   1  |  4  |   3    |   1  |  1  |
 | Renan   |  4   |  5  |     4      |      4     |    3   |    4   |   5   |     4    |    1    |   3  |  5  |   4    |   4  |  5  |
 | Robert  |  ?   |  ?  |     ?      |      ?     |    ?   |    ?   |   ?   |     ?    |    ?    |   ?  |  ?  |   ?    |   ?  |  ?  |
