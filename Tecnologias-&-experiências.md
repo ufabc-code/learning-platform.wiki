@@ -1,4 +1,4 @@
-** REGRA DE CONHECIMENTO ** 
+**REGRA DE CONHECIMENTO** 
 
 1. Nunca vi e nem utilizei
 2. Ja vi algumas utilizações
@@ -7,7 +7,7 @@
 5. Especialista
 
 
-** Sprint 1:**
+**Sprint 1:**
 | Nomes   | HTML | CSS | Javascript | Typescript | NodeJS | NextJS | React | Tailwind | MongoDB | TRPC | Git | Github | Jest | RTL |
 | --------| :--: | :-: | :--------: | :--------: | :----: | :----: | :---: | :------: | :-----: | :--: | :-: | :----: | :--: | :-: |
 | Aline   |  3   |  3  |     3      |      2     |    2   |    1   |   2   |     1    |    1    |   1  |  4  |   3    |   1  |  1  |
@@ -16,7 +16,7 @@
 | Robert  |  4   |  3  |     4      |      4     |    4   |    2   |   4   |     3    |    3    |   1  |  3  |   3    |   4  |  1  |
 | Wesley  |  3   |  2  |     4      |      4     |    3   |    1   |   3   |     1    |    2    |   1  |  4  |   3    |   2  |  1  |
 
-** Sprint 2:**
+**Sprint 2:**
 | Nomes   | HTML | CSS | Javascript | Typescript | NodeJS | NextJS | React | Tailwind | MongoDB | TRPC | Git | Github | Jest | RTL |
 | --------| :--: | :-: | :--------: | :--------: | :----: | :----: | :---: | :------: | :-----: | :--: | :-: | :----: | :--: | :-: |
 | Aline   |  3   |  3  |     3      |      2     |    2   |    1   |   2   |     2    |    1    |   1  |  4  |   3    |   1  |  1  |
