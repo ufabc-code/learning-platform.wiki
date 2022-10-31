@@ -6,5 +6,5 @@ Pretensão de desenvolvimento (4h)
 | Heber   |    ?    |
 | Renan   |    ?    |
 | Robert  |    ?    |
-| Wesley  |    ?    |
+| Wesley  | Sab, Dom |
 
