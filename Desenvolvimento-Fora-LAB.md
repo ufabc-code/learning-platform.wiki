@@ -4,7 +4,7 @@ Pretensão de desenvolvimento (4h)
 | --------|:-------:|
 | Aline   | Domingo |
 | Heber   |    ?    |
-| Renan   |    ?    |
+| Renan   |Sab, Dom |
 | Robert  | Todos a tarde/noite |
 | Wesley  | Sab, Dom |
 
