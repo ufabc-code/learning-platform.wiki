@@ -1,7 +1,7 @@
 ## Sprint 2
 
 | Pontos Positivos   |   Pontos Negativos                   |
-| ----------------   |:------------------------------------:|
+|:------------------:|:------------------------------------:|
 | Pareamento em aula | Pair Programming async               |
 | MVP                | Git/ criação de branch               | 
 | -                  | Unificação das ideias e design       |
