@@ -1,4 +1,4 @@
-## Sprint 2
+## Retrospectiva - Sprint 2
 
 | Pontos Positivos   |   Pontos Negativos                   |
 |:------------------:|:------------------------------------:|
@@ -14,3 +14,5 @@
   - sex: 19h-23h59 (todos); 
   - sab: 14h30 (todos); ou 23h59 (todos, Wesley?); 
   - dom: 10h30 ou 14h ou 18h (todos);
+
+## Planning - Sprint 3
