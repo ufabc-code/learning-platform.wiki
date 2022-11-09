@@ -7,7 +7,7 @@
 | -                  | Unificação das ideias e design       |
 | -                  | Planejamento/detalhamento das issues | 
 
-### Planos de ação:
+**Planos de ação:**
 - Ajustar na próxima aula dia 09/11 os pontos 1, 2 e 3;
 - Pair programming:
   - qua: 21h30 (Renan, Aline e Robert); 
