@@ -15,4 +15,12 @@
   - sab: 14h30 (todos); ou 23h59 (todos, Wesley?); 
   - dom: 10h30 ou 14h ou 18h (todos);
 
-## Planning - Sprint 3
+## Sprint 4 
+
+#### Erros corrigidos pela equipe
+1. Validação da questão de código estava sendo feita de forma amigável apenas no front-end, ou seja, no back-end não estava validando as questões devido a "espaços em branco";
+2. Login do usuário autenticado, exibindo o botão de logout em vez de login novamente;
+
+#### Erros a corrigir:
+1. Quando o usuário não está logado não aparece nenhum tipo de erro ao acessar o curso, apenas carrega uma página em branco e não aparece as questões
+2. Módulos de operadores carrega as questões do módulo de variáveis (dentro do curso de python que possui dois módulos)
